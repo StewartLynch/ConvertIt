@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Xcode: personal settings and build output
+xcuserdata/
+DerivedData/
+build/
+*.xcresult
+
+# Swift Package Manager
+.build/
+
+# Signing files and secrets: never publish these
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+.env
+Secrets.xcconfig

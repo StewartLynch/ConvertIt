@@ -1,0 +1,35 @@
+{
+  "fill" : {
+    "linear-gradient" : [
+      "srgb:0.16863,0.54902,1.00000,1.00000",
+      "srgb:0.04314,0.24706,0.72157,1.00000"
+    ]
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "image-name" : "2 White Arrow.svg",
+          "name" : "2 White Arrow"
+        },
+        {
+          "image-name" : "1 Yellow Arrow.svg",
+          "name" : "1 Yellow Arrow"
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.3
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "squares" : [
+      "iOS"
+    ]
+  }
+}
