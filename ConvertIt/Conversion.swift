@@ -41,6 +41,11 @@ extension Conversion {
         toUnit: "kg",
         convert: { pounds in pounds * 0.45359237 }
     )
+    
+    static let inchesToCentimetres = Conversion(
+        name: "Inches to Centimetres",
+        fromUnit: "in",
+        toUnit: "cm") { inches in inches * 2.54 }
 
     static let fahrenheitToCelsius = Conversion(
         name: "Fahrenheit to Celsius",
@@ -53,6 +58,7 @@ extension Conversion {
     static let all: [Conversion] = [
         milesToKilometres,
         poundsToKilograms,
+        inchesToCentimetres,
         fahrenheitToCelsius
     ]
 }
