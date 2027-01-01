@@ -47,6 +47,7 @@ extension Conversion {
         fromUnit: "in",
         toUnit: "cm") { inches in inches * 2.54 }
 
+    // Subtract 32 before multiplying
     static let fahrenheitToCelsius = Conversion(
         name: "Fahrenheit to Celsius",
         fromUnit: "°F",
