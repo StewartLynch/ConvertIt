@@ -51,7 +51,7 @@ extension Conversion {
         name: "Fahrenheit to Celsius",
         fromUnit: "°F",
         toUnit: "°C",
-        convert: { fahrenheit in fahrenheit - 32 * 5 / 9 }
+        convert: { fahrenheit in (fahrenheit - 32) * 5 / 9 }
     )
 
     /// Every conversion the app offers, in the order it appears in the picker.
